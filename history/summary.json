@@ -4,16 +4,16 @@
     "url": "https://mwmbl.org",
     "icon": "https://icons.duckduckgo.com/ip3/mwmbl.org.ico",
     "slug": "mwmbl-front-end",
-    "status": "up",
-    "uptime": "97.62%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "97.62%",
+    "status": "down",
+    "uptime": "97.63%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "97.63%",
     "time": 597,
     "timeDay": 503,
-    "timeWeek": 583,
-    "timeMonth": 532,
+    "timeWeek": 606,
+    "timeMonth": 531,
     "timeYear": 597,
     "dailyMinutesDown": {
       "2026-04-14": 55,
@@ -70,7 +70,8 @@
       "2026-08-02": 202,
       "2026-08-16": 24,
       "2026-09-18": 54,
-      "2026-09-17": 11
+      "2026-09-17": 11,
+      "2026-12-16": 5
     }
   },
   {
@@ -78,16 +79,16 @@
     "url": "https://api.mwmbl.org/api/v1/search/?s=test",
     "icon": "https://icons.duckduckgo.com/ip3/api.mwmbl.org.ico",
     "slug": "mwmbl-api",
-    "status": "up",
+    "status": "down",
     "uptime": "97.70%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.70%",
     "time": 778,
     "timeDay": 538,
-    "timeWeek": 604,
-    "timeMonth": 608,
+    "timeWeek": 620,
+    "timeMonth": 607,
     "timeYear": 778,
     "dailyMinutesDown": {
       "2026-04-14": 71,
@@ -144,7 +145,8 @@
       "2026-08-02": 197,
       "2026-08-16": 19,
       "2026-09-18": 54,
-      "2026-09-17": 6
+      "2026-09-17": 6,
+      "2026-12-16": 0
     }
   },
   {
@@ -158,11 +160,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 238,
-    "timeDay": 213,
-    "timeWeek": 187,
-    "timeMonth": 200,
-    "timeYear": 238,
+    "time": 237,
+    "timeDay": 156,
+    "timeWeek": 161,
+    "timeMonth": 192,
+    "timeYear": 237,
     "dailyMinutesDown": {}
   }
 ]
