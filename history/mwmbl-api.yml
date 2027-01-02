@@ -1,7 +1,7 @@
 url: https://api.mwmbl.org/api/v1/search/?s=test
 status: up
 code: 200
-responseTime: 498
-lastUpdated: 2027-01-01T03:25:04.023Z
+responseTime: 792
+lastUpdated: 2027-01-02T02:59:44.618Z
 startTime: 2026-04-13T15:20:02.962Z
 generator: Upptime <https://github.com/upptime/upptime>
